@@ -35,3 +35,6 @@ The project followed a structured data preprocessing workflow:
 - Missing Value Handling
 - Data Preprocessing
 - Dataset Preparation
+
+### video link
+https://drive.google.com/file/d/1X9mGnRUtdIjlpo6QOJZAtMiE4d5hu8Pj/view?usp=drive_link
